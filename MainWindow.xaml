@@ -1,0 +1,12 @@
+<Window x:Class="MirrorCam.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MirrorCam"
+        Width="640"
+        Height="480"
+        WindowStyle="None"
+        ResizeMode="CanResizeWithGrip"
+        ShowInTaskbar="False"
+        Background="Black">
+    <Image x:Name="CameraImage" Stretch="UniformToFill" />
+</Window>
